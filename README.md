@@ -19,6 +19,10 @@ The pattern is more nuanced than that. Where exactly is the key during the reque
 
 Most BYOK products handle these questions by ignoring them. This checklist is for the products that don't want to.
 
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
+
 ## License
 
 MIT for the documentation.
